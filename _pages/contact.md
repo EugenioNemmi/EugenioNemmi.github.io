@@ -14,6 +14,8 @@ Sapienza University of Rome<br>
 Viale Regina Elena 295<br>
 00161 Rome, Italy
 
+My office is in Building F, first floor.
+
 [Open in Google Maps](https://www.google.com/maps/search/?api=1&query=Viale+Regina+Elena+295+Roma)
 
 ## Email
