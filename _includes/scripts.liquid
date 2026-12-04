@@ -381,3 +381,8 @@
   <!-- Guillermo & Nadja, the wandering cats -->
   <script defer src="{{ '/assets/js/cats.js' | relative_url | bust_file_cache }}"></script>
 {% endif %}
+
+{% if site.goatcounter and jekyll.environment == 'production' %}
+  <!-- GoatCounter: cookie-free visitor count, only on the live site -->
+  <script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{% endif %}

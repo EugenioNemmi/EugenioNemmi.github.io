@@ -55,6 +55,7 @@ external_services:
 navbar_fixed: true
 footer_fixed: true
 cats: true # Guillermo & Nadja occasionally wander along the bottom of the page (assets/js/cats.js); false to turn off
+goatcounter: eugenionemmi # visitor stats at https://eugenionemmi.goatcounter.com (empty = off)
 search_enabled: true
 socials_in_search: true
 posts_in_search: false
